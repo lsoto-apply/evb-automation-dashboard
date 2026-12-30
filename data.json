@@ -1,15 +1,25 @@
 {
-  "lastUpdated": "2026-12-30T11:32:19.118820+00:00",
+  "lastUpdated": "2026-12-30T19:01:01.106260+00:00",
   "jira": {
     "summary": {
       "total": 23,
       "byStatus": {
-        "Done": 7,
-        "Releasing": 1,
+        "Done": 8,
         "To Do": 15
       }
     },
     "tickets": [
+      {
+        "key": "EVB-38",
+        "url": "https://reigncl.atlassian.net/browse/EVB-38",
+        "summary": "[QA-Automation][B2B-Chile] Carro de compras - C\u00e1lculo de montos y totales",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Luis Soto",
+        "updated": "2026-12-30T09:32:01.861-0300",
+        "priority": "Medium",
+        "labels": []
+      },
       {
         "key": "EVB-39",
         "url": "https://reigncl.atlassian.net/browse/EVB-39",
@@ -18,17 +28,6 @@
         "statusCategory": "done",
         "assignee": "Luis Soto",
         "updated": "2026-11-04T10:38:13.076-0300",
-        "priority": "Medium",
-        "labels": []
-      },
-      {
-        "key": "EVB-38",
-        "url": "https://reigncl.atlassian.net/browse/EVB-38",
-        "summary": "[QA-Automation][B2B-Chile] Carro de compras - C\u00e1lculo de montos y totales",
-        "status": "Releasing",
-        "statusCategory": "indeterminate",
-        "assignee": "Luis Soto",
-        "updated": "2026-10-29T10:56:26.682-0300",
         "priority": "Medium",
         "labels": []
       },
